@@ -18,6 +18,8 @@ custom-activity
 ----
 What's the text do you want bot display in activity status.
 
+_If you don't set, it will display current time._
+
 admin-id
 ----
 What's the id of the admin.
