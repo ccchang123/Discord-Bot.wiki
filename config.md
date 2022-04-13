@@ -1,86 +1,83 @@
-**language:**
-
+language:
+----
 Set the bot language.
 
 You also can use ".chlang" command in discord to change it.
 
 Can use: zh-tw, en-us, zh-cn
-----
-**token:**
 
+token:
+----
 Your discord bot token.
-----
-**command-prefix:**
 
+command-prefix:
+----
 What's the prefix with commands you want.
-----
-**local-channel-id:**
 
+local-channel-id:
+----
 When a user joins this channel, the bot will create a temp voice channel.
 
 If you want disable it, please type 000000000000000000
-----
-**create-category-id:**
 
+create-category-id:
+----
 In which category the bot will create the temp voice channel.
 
 If you want disable it, please type 000000000000000000
+
+admin-id:
 ----
-**admin-id-1:**
-
-**admin-id-2:**
-
 What's the id of the admin.
 
 If you want disable it, please type 000000000000000000
-----
-**debug-mode:**
 
+debug-mode:
+----
 Enable debug mode?
 
 Can use: true, false
 
 If enable, will create a BotLog.txt file in folder
-----
-**command-gay:**
 
+command-gay:
+----
 Enable gay command?
 
 Can use: true, false
-----
-**command-time:**
 
+command-time:
+----
 Enable time command?
 
 Can use: true, false
-----
-**command-exit:**
 
+command-exit:
+----
 Enable exit command?
 
 Can use: true, false
-----
-**command-tlm:**
 
+command-tlm:
+----
 Enable tlm command?
 
 Can use: true, false
-----
-**command-copy:**
 
+command-copy:
+----
 Enable copy command?
 
 Can use: true, false
-----
-**command-reload:**
 
+command-reload:
+----
 Enable reload command?
 
 Can use: true, false
-----
-**command-chlang:**
 
+command-chlang:
+----
 Enable chlang command?
 
 Can use: true, false
-----
