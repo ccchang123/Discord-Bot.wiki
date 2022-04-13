@@ -36,9 +36,13 @@ debug-mode
 ----
 Enable debug mode?
 
-Can use: true, false
+_**It is recommended not to enable. Unless you need to use it.**_
 
-If enable, will create a BotLog.txt file in folder
+_**If set true, bot will logging discord server everything.**_
+
+_**and will create a BotLog.txt file in folder.**_
+
+Can use: true, false
 
 command-gay
 ----
