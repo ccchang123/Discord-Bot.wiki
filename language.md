@@ -34,6 +34,10 @@ lang-changed
 ----
 Message when use ".chlang".
 
+activity-changed
+----
+Message when use ".chact".
+
 reloaded
 ----
 Message when use ".reload".
