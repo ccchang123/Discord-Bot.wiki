@@ -14,6 +14,16 @@ command-prefix
 ----
 What's the prefix with commands you want.
 
+custom-activity
+----
+What's the text do you want bot display in activity status.
+
+admin-id
+----
+What's the id of the admin.
+
+If you want disable it, please type 000000000000000000
+
 local-channel-id
 ----
 When a user joins this channel, the bot will create a temp voice channel.
@@ -26,9 +36,9 @@ In which category the bot will create the temp voice channel.
 
 If you want disable it, please type 000000000000000000
 
-admin-id
+picture-only-channel-id
 ----
-What's the id of the admin.
+When user type in this channel, bot will delete message.
 
 If you want disable it, please type 000000000000000000
 
@@ -83,5 +93,11 @@ Can use: true, false
 command-chlang
 ----
 Enable chlang command?
+
+Can use: true, false
+
+command-chact
+----
+Enable chact command?
 
 Can use: true, false
