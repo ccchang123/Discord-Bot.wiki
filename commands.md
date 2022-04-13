@@ -6,7 +6,7 @@ _Just fun_
 
 time
 ----
-Get current time.
+Get the current time.
 
 exit
 ----
