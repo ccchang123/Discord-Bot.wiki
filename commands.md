@@ -33,3 +33,9 @@ chlang
 Change the bot language.
 
 _When restart the bot, the language setting will follow the config.json_
+
+chact
+----
+Change the bot activity.
+
+_When restart the bot, the activity setting will follow the config.json_
