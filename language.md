@@ -50,6 +50,10 @@ permission-error
 ----
 Message when the user doesn't have permission to use the command.
 
+language-error
+----
+Message when use ".chlang" but can't find the language file.
+
 debug-enabled
 ----
 Message when enabled the debug mode.
