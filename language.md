@@ -8,7 +8,7 @@ The suffix of temp voice channel.
 
 when-channel-create
 ----
-Message when created the temp voice channel.
+Message in backstage when created the temp voice channel.
 
 usage
 ----
@@ -24,7 +24,7 @@ The command tip of use "tlm" command.
 
 sent-temp-message
 ----
-Message when someone sent the tlm message.
+Message in backstage when someone sent the tlm message.
 
 change-lang-message
 ----
@@ -32,23 +32,31 @@ The command tip of use "chlang" command.
 
 lang-changed
 ----
-Message when use "chlang".
+Message in discord when successful use "chlang" command.
 
 activity-changed
 ----
-Message when use "chact".
+Message in discord when successful use "chact" command.
 
 reloaded
 ----
-Message when use "reload".
+Message in discord when successful use "reload" command.
 
 permission-error
 ----
-Message when the user doesn't have permission to use the command.
+Message in discord when the user doesn't have permission to use the command.
 
 language-error
 ----
-Message when use "chlang" but can't find the language file.
+Message in discord when use "chlang" command, but can't find the language file.
+
+reset-error
+----
+Message in discord when use "RESET" command, but the debug mode is disable.
+
+not-owner
+----
+Message in discord when use "RESET" command, but not the server owner.
 
 message-clear-tip / message-clear-tip-count
 ----
@@ -56,7 +64,19 @@ The command tip of use "clear" command.
 
 message-cleared
 ----
-Message when use "clear".
+Message in discord when use "clear" command.
+
+menu-name
+----
+Message in discord when use "menu" command.
+
+menu-select
+----
+Message in menu form.
+
+selected
+----
+Message in discord when use "menu" command and selected something.
 
 debug-enabled
 ----
@@ -77,6 +97,10 @@ The command tip of need some message.
 language
 ----
 The command tip of need some language type.
+
+count
+----
+The command tip of need some number.
 
 someone's
 ----
