@@ -1,3 +1,5 @@
+You can also use the "menu" command in discord to get the command list.
+
 clear
 ----
 Clear the message.
