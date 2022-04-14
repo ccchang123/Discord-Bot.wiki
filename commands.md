@@ -4,6 +4,11 @@ Get someone's gay level.
 
 _Just fun_
 
+clear
+----
+Clear the message.
+You can also mention a user for delete.
+
 time
 ----
 Get the current time.
