@@ -31,6 +31,10 @@ Get someone's gay level.
 
 _Just fun_
 
+menu
+----
+Open the command menu.
+
 reload
 ----
 Reload the config and language file.
