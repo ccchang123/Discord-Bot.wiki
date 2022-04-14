@@ -1,37 +1,7 @@
-gay
-----
-Get someone's gay level.
-
-_Just fun_
-
 clear
 ----
 Clear the message.
 You can also mention a user for delete.
-
-time
-----
-Get the current time.
-
-exit
-----
-End the bot.
-
-tlm
-----
-Send the Time-limited message
-
-Messages will be deleted after 10 minutes.
-
-copy
-----
-Copy the current channel.
-
-You can add "-d" in command to **copy and delete** the current channel.
-
-reload
-----
-Reload the config and language file.
 
 chlang
 ----
@@ -44,3 +14,40 @@ chact
 Change the bot activity.
 
 _When restart the bot, the activity setting will follow the config.json_
+
+copy
+----
+Copy the current channel.
+
+You can add "-d" in command to **copy and delete** the current channel.
+
+exit
+----
+End the bot.
+
+gay
+----
+Get someone's gay level.
+
+_Just fun_
+
+reload
+----
+Reload the config and language file.
+
+time
+----
+Get the current time.
+
+
+tlm
+----
+Send the Time-limited message
+
+Messages will be deleted after 10 minutes.
+
+RESET
+----
+Clear **everything** in config.json, and set to initial setting.
+
+_Only the server owner can use this command, and debug mode must be enabled._
