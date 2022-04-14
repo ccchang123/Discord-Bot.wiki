@@ -50,4 +50,4 @@ RESET
 ----
 Clear **everything** in config.json, and set to initial setting.
 
-_Only the server owner can use this command, and debug mode must be enabled._
+_Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
