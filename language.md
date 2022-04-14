@@ -50,7 +50,7 @@ language-error
 ----
 Message when use "chlang" but can't find the language file.
 
-message-clear-tip  message-clear-tip-count
+message-clear-tip / message-clear-tip-count
 ----
 The command tip of use "clear" command.
 
