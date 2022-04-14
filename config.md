@@ -20,6 +20,12 @@ What's the text do you want bot display in activity status.
 
 _If you don't set, it will display current time._
 
+owner-id
+----
+What's the id of the server owner, usually is your id.
+
+If you want disable it, please type 000000000000000000
+
 admin-id
 ----
 What's the id of the admin.
@@ -43,7 +49,7 @@ picture-only-channel-id
 When user type in this channel, bot will delete message.
 
 If you want disable it, please type 000000000000000000
-
+-- --
 debug-mode
 ----
 Enable debug mode?
@@ -55,40 +61,10 @@ _**If set true, bot will logging discord server everything.**_
 _**and will create a BotLog.txt file in folder.**_
 
 Can use: true, false
-
-command-gay
+-- --
+command-clear
 ----
-Enable gay command?
-
-Can use: true, false
-
-command-time
-----
-Enable time command?
-
-Can use: true, false
-
-command-exit
-----
-Enable exit command?
-
-Can use: true, false
-
-command-tlm
-----
-Enable tlm command?
-
-Can use: true, false
-
-command-copy
-----
-Enable copy command?
-
-Can use: true, false
-
-command-reload
-----
-Enable reload command?
+Enable clear command?
 
 Can use: true, false
 
@@ -104,8 +80,45 @@ Enable chact command?
 
 Can use: true, false
 
-command-clear
+command-copy
 ----
-Enable clear command?
+Enable copy command?
 
 Can use: true, false
+
+command-exit
+----
+Enable exit command?
+
+Can use: true, false
+
+command-gay
+----
+Enable gay command?
+
+Can use: true, false
+
+command-reload
+----
+Enable reload command?
+
+Can use: true, false
+
+command-time
+----
+Enable time command?
+
+Can use: true, false
+
+command-tlm
+----
+Enable tlm command?
+
+Can use: true, false
+
+command-reset
+----
+Enable RESET command?
+Can use: true, false
+
+
