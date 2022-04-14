@@ -121,4 +121,4 @@ command-reset
 Enable RESET command?
 Can use: true, false
 
-
+_Only the server owner can use this command, and debug mode must be enabled._
