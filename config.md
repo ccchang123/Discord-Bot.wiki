@@ -2,7 +2,7 @@ language
 ----
 Set the bot language.
 
-You also can use ".chlang" command in discord to change it.
+You can also use ".chlang" command in discord to change it.
 
 Can use: zh-tw, en-us, zh-cn
 
@@ -101,5 +101,11 @@ Can use: true, false
 command-chact
 ----
 Enable chact command?
+
+Can use: true, false
+
+command-clear
+----
+Enable clear command?
 
 Can use: true, false
