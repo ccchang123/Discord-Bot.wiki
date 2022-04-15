@@ -1,59 +1,52 @@
 You can also use the "menu" command in discord to get the command list.
 
-clear
-----
-Clear the message.
-You can also mention a user for delete.
+# User command
 
-chlang
-----
-Change the bot language.
+### menu
+> Open the command menu.
 
-_When restart the bot, the language setting will follow the config.json_
+### gay
+> Get someone's gay level.
+>
+> _Just fun_
 
-chact
-----
-Change the bot activity.
+### time
+> Get the current time.
 
-_When restart the bot, the activity setting will follow the config.json_
+# Admin command
 
-copy
-----
-Copy the current channel.
+### clear
+> Clear the message.
+>
+> You can also mention a user for delete.
 
-You can add "-d" in command to **copy and delete** the current channel.
+### chlang
+> Change the bot language.
+>
+> _When restart the bot, the language setting will follow the config.json_
 
-exit
-----
-End the bot.
+### chact
+> Change the bot activity.
+>
+> _When restart the bot, the activity setting will follow the config.json_
 
-gay
-----
-Get someone's gay level.
+### copy
+> Copy the current channel.
+>
+> You can add "-d" in command to **copy and delete** the current channel.
 
-_Just fun_
+### exit
+> End the bot.
 
-menu
-----
-Open the command menu.
+### reload
+> Reload the config and language file.
 
-reload
-----
-Reload the config and language file.
+### tlm
+> Send the Time-limited message
+>
+> Messages will be deleted after 10 minutes.
 
-time
-----
-Get the current time.
-
-
-tlm
-----
-Send the Time-limited message
-
-Messages will be deleted after 10 minutes.
-
-RESET
-----
-Clear **everything** in config.json, and set to initial setting.
-
-_Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
+### RESET
+> Clear **everything** in config.json, and set to initial setting.
+>
+> _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
