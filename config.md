@@ -44,19 +44,18 @@
 >
 > If you want disable it, please type 000000000000000000
 
--- --
-debug-mode
-----
-Enable debug mode?
+# Debug option
 
-_**It is recommended not to enable. Unless you need to use it.**_
-
-_**If set true, bot will logging discord server everything.**_
-
-_**and will create a BotLog.txt file in folder.**_
-
-Can use: true, false
--- --
+### debug-mode
+> Enable debug mode?
+> 
+> _**It is recommended not to enable. Unless you need to use it.**_
+> 
+> _**If set true, bot will logging discord server everything.**_
+> 
+> _**and will create a BotLog.txt file in folder.**_
+> 
+> Can use: true, false
 
 # Command options
 
