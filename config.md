@@ -1,54 +1,49 @@
-language
-----
-Set the bot language.
+# Bot options
 
-You can also use ".chlang" command in discord to change it.
+### language
+> Set the bot language.
+>
+> You can also use ".chlang" command in discord to change it.
+>
+> Can use: zh-tw, en-us, zh-cn
 
-Can use: zh-tw, en-us, zh-cn
+### token
+> Your discord bot token.
 
-token
-----
-Your discord bot token.
+### command-prefix
+> What's the prefix with commands you want.
+>
 
-command-prefix
-----
-What's the prefix with commands you want.
+### custom-activity
+> What's the text do you want bot display in activity status.
+>
+> _If you don't set, it will display current time._
 
-custom-activity
-----
-What's the text do you want bot display in activity status.
+### owner-id
+> What's the id of the server owner, usually is your id.
+>
+> If you want disable it, please type 000000000000000000
 
-_If you don't set, it will display current time._
+### admin-id
+> What's the id of the admin.
+>
+> If you want disable it, please type 000000000000000000
 
-owner-id
-----
-What's the id of the server owner, usually is your id.
+### local-channel-id
+> When a user joins this channel, the bot will create a temp voice channel.
+>
+> If you want disable it, please type 000000000000000000
 
-If you want disable it, please type 000000000000000000
+### create-category-id
+> In which category the bot will create the temp voice channel.
+>
+> If you want disable it, please type 000000000000000000
 
-admin-id
-----
-What's the id of the admin.
+### picture-only-channel-id
+> When user type in this channel, bot will delete message.
+>
+> If you want disable it, please type 000000000000000000
 
-If you want disable it, please type 000000000000000000
-
-local-channel-id
-----
-When a user joins this channel, the bot will create a temp voice channel.
-
-If you want disable it, please type 000000000000000000
-
-create-category-id
-----
-In which category the bot will create the temp voice channel.
-
-If you want disable it, please type 000000000000000000
-
-picture-only-channel-id
-----
-When user type in this channel, bot will delete message.
-
-If you want disable it, please type 000000000000000000
 -- --
 debug-mode
 ----
@@ -62,63 +57,57 @@ _**and will create a BotLog.txt file in folder.**_
 
 Can use: true, false
 -- --
-command-clear
-----
-Enable clear command?
 
-Can use: true, false
+# Command options
 
-command-chlang
-----
-Enable chlang command?
+### command-clear
+> Enable clear command?
+>
+> Can use: true, false
 
-Can use: true, false
+### command-chlang
+> Enable chlang command?
+>
+> Can use: true, false
 
-command-chact
-----
-Enable chact command?
+### command-chact
+> Enable chact command?
+>
+> Can use: true, false
 
-Can use: true, false
+### command-copy
+> Enable copy command?
+>
+> Can use: true, false
 
-command-copy
-----
-Enable copy command?
+### command-exit
+> Enable exit command?
+>
+> Can use: true, false
 
-Can use: true, false
+### command-gay
+> Enable gay command?
+>
+> Can use: true, false
 
-command-exit
-----
-Enable exit command?
+### command-reload
+> Enable reload command?
+>
+> Can use: true, false
 
-Can use: true, false
+### command-time
+> Enable time command?
+>
+> Can use: true, false
 
-command-gay
-----
-Enable gay command?
+### command-tlm
+> Enable tlm command?
+>
+> Can use: true, false
 
-Can use: true, false
-
-command-reload
-----
-Enable reload command?
-
-Can use: true, false
-
-command-time
-----
-Enable time command?
-
-Can use: true, false
-
-command-tlm
-----
-Enable tlm command?
-
-Can use: true, false
-
-command-reset
-----
-Enable RESET command?
-Can use: true, false
-
-_Only the server owner can use this command, and debug mode must be enabled._
+### command-reset
+> Enable RESET command?
+>
+> Can use: true, false
+>
+> _Only the server owner can use this command, and debug mode must be enabled._
