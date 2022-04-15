@@ -66,6 +66,34 @@ message-cleared
 ----
 Message in discord when use "clear" command.
 
+user-banned
+----
+Message in discord when user has been banned.
+
+user-unbanned
+----
+Message in discord when user has been unbanned.
+
+user-kicked
+----
+Message in discord when user has been kicked.
+
+user-warned / warn-reason
+----
+Message in discord when user has been warned.
+
+warn-amount
+----
+Message in discord when use "showwarn" and "clearwarn" command.
+
+warn-nowarn
+----
+Message in discord when use "showwarn" and "clearwarn" and the member has no warning.
+
+warn-cleared-all
+----
+Message in discord when successfully cleared all warnings.
+
 menu-name
 ----
 Message in discord when use "menu" command.
