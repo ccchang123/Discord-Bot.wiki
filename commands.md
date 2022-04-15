@@ -24,6 +24,8 @@ You can also use the "menu" command in discord to get the command list.
 ### reload
 > Reload the config and language file.
 ## Server management
+### ban
+> Ban a user.
 ### clear
 > Clear the message.
 >
@@ -32,10 +34,22 @@ You can also use the "menu" command in discord to get the command list.
 > Copy the current channel.
 >
 > You can add "-d" in command to **copy and delete** the current channel.
+### clearwarn
+> Clear member's warning.
+>
+> You can add "-a" to the end of the command to clear **all warnings**.
+### kick
+> Kick a member.
+### showwarn
+> Show the number of warnings for members.
 ### tlm
 > Send the Time-limited message
 >
 > Messages will be deleted after 10 minutes.
+### unban
+> unban a user.
+### warn
+> warn a member.
 ## Dangerous command
 ### RESET
 > Clear **everything** in config.json and warns.json, and set to initial setting.
