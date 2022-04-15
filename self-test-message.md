@@ -2,6 +2,10 @@
 
 The config.json file is missing.
 
+### load warns file --- fail
+
+The warns.json file is missing.
+
 ### load lang folder --- fail
 
 The lang folder is missing.
