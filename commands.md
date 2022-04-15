@@ -1,5 +1,7 @@
 You can also use the "menu" command in discord to get the command list.
 
+Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot/wiki/config#command-prefix) before the command.
+
 # User command
 ### menu
 > Open the command menu.
