@@ -47,6 +47,8 @@ You can also use the "menu" command in discord to get the command list.
 > Messages will be deleted after 10 minutes.
 
 ### RESET
-> Clear **everything** in config.json, and set to initial setting.
+> Clear **everything** in config.json and warns.json, and set to initial setting.
 >
 > _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
+>
+> After you reset the bot, please setup the config and restart the bot.
