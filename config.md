@@ -84,6 +84,11 @@
 >
 > Can use: true, false
 
+### command-clearwarn
+> Enable clearwarn command?
+>
+> Can use: true, false
+
 ### command-exit
 > Enable exit command?
 >
