@@ -130,6 +130,10 @@ count
 ----
 The command tip of need some number.
 
+reason
+----
+The command tip of need some reason.
+
 someone's
 ----
 someone's
