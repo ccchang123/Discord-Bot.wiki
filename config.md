@@ -18,7 +18,12 @@
 > What's the text do you want bot display in activity status.
 >
 > _If you don't set, it will display current time._
+>
+> for example:
 
+"custom-activity": "Discord Bot"
+
+![](https://cdn.discordapp.com/attachments/901082947732520980/964440089960796160/unknown.png?size=4096)
 ### owner-id
 > What's the id of the server owner, usually is your id.
 >
