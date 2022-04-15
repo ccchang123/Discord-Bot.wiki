@@ -59,6 +59,11 @@
 
 # Command options
 
+### command-ban
+> Enable ban command?
+>
+> Can use: true, false
+
 ### command-clear
 > Enable clear command?
 >
@@ -89,10 +94,27 @@
 >
 > Can use: true, false
 
+### command-kick
+> Enable kick command?
+>
+> Can use: true, false
+
 ### command-reload
 > Enable reload command?
 >
 > Can use: true, false
+
+### command-showwarn
+> Enable showwarn command?
+>
+> Can use: true, false
+
+### command-reset
+> Enable RESET command?
+>
+> Can use: true, false
+>
+> _Only the server owner can use this command, and debug mode must be enabled._
 
 ### command-time
 > Enable time command?
@@ -104,9 +126,12 @@
 >
 > Can use: true, false
 
-### command-reset
-> Enable RESET command?
+### command-unban
+> Enable unban command?
 >
 > Can use: true, false
+
+### command-warn
+> Enable warn command?
 >
-> _Only the server owner can use this command, and debug mode must be enabled._
+> Can use: true, false
