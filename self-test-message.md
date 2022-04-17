@@ -6,6 +6,14 @@ The config.json file is missing.
 
 The warns.json file is missing.
 
+### load admin file --- fail
+
+The admin.json file is missing.
+
+### load bypass file --- fail
+
+The bypass.json file is missing.
+
 ### load lang folder --- fail
 
 The lang folder is missing.
