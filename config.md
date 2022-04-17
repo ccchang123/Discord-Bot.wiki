@@ -29,11 +29,6 @@
 >
 > If you want disable it, please type 000000000000000000
 
-### admin-id
-> What's the id of the admin.
->
-> If you want disable it, please type 000000000000000000
-
 ### local-channel-id
 > When a user joins this channel, the bot will create a temp voice channel.
 >
@@ -63,6 +58,16 @@
 > Can use: true, false
 
 # Command options
+
+### command-addadmin
+> Enable addadmin command?
+>
+> Can use: true, false
+
+### command-addbypass
+> Enable addbypass command?
+>
+> Can use: true, false
 
 ### command-ban
 > Enable ban command?
@@ -114,17 +119,20 @@
 >
 > Can use: true, false
 
+### command-removeadmin
+> Enable removeadmin command?
+>
+> Can use: true, false
+
+### command-removebypass
+> Enable removebypass command?
+>
+> Can use: true, false
+
 ### command-showwarn
 > Enable showwarn command?
 >
 > Can use: true, false
-
-### command-reset
-> Enable RESET command?
->
-> Can use: true, false
->
-> _Only the server owner can use this command, and debug mode must be enabled._
 
 ### command-time
 > Enable time command?
@@ -141,7 +149,19 @@
 >
 > Can use: true, false
 
+### command-uinfo
+> Enable uinfo command?
+>
+> Can use: true, false
+
 ### command-warn
 > Enable warn command?
 >
 > Can use: true, false
+
+### command-reset
+> Enable RESET command?
+>
+> Can use: true, false
+>
+> _Only the server owner can use this command, and debug mode must be enabled._
