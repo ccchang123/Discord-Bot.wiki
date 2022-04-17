@@ -24,7 +24,7 @@ After that, configure the bot to ensure its connection to Discord.
 Lazy to setup? **See Blow**
 
 ### Invite To Server
-You can also [invite](https://discord.com/api/oauth2/authorize?client_id=698811788300517376&permissions=8&scope=bot) my test bot to you server to run music command.
+You can also [invite](https://discord.com/api/oauth2/authorize?client_id=698811788300517376&permissions=8&scope=bot) my test bot to you server to run command.
 
 ## Reload Bot
 Reload the config and language setting in Discord-Bot is very easy.
