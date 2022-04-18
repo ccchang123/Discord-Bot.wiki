@@ -24,7 +24,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ### exit
 > End the bot.
 >
-> _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
+> _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command._
 ### reload
 > Reload the config and language file.
 ## Server management
