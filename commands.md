@@ -58,6 +58,8 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > You can add "-a" to the end of the command to clear **all warnings**.
 ### kick
 > Kick a member.
+### mute
+> Mute a member.
 ### removeadmin
 > Remove a member from the administrator list.
 >
@@ -73,9 +75,11 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 >
 > Messages will be deleted after 10 minutes.
 ### unban
-> unban a user.
+> Unban a user.
+### unmute
+> Unmute a member.
 ### warn
-> warn a member.
+> Warn a member.
 ### uinfo
 > Show a member's information.
 ## Dangerous command
@@ -85,3 +89,20 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
 >
 > After you reset the bot, please setup the config and restart the bot.
+## Music bot command
+### play (p)
+> Play the music from url.
+### pause
+> Pause the music.
+### resume
+> Resume the music.
+### repeat
+> Switch the repeat mode.
+### volume
+> Change the volume of bot.
+### stop
+> Stop the music
+### connect
+> Let the bot connect to your channel.
+### leave
+> Let the bot leave from your channel.
