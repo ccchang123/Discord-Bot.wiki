@@ -44,6 +44,20 @@
 >
 > If you want disable it, please type 000000000000000000
 
+### auto-mute
+> How many warnings are there for members to automatically mute.
+>
+> If you want disable it, please do NOT set.
+### auto-kick
+> How many warnings are there for members to automatically kick.
+>
+> If you want disable it, please do NOT set.
+
+### auto-ban
+> How many warnings are there for members to automatically ban.
+>
+> If you want disable it, please do NOT set.
+
 # Debug option
 
 ### debug-mode
@@ -63,11 +77,15 @@
 > Enable addadmin command?
 >
 > Can use: true, false
+>
+> _Only the server administrator can use this command._
 
 ### command-addbypass
 > Enable addbypass command?
 >
 > Can use: true, false
+>
+> _Only the server administrator can use this command._
 
 ### command-ban
 > Enable ban command?
@@ -103,6 +121,8 @@
 > Enable exit command?
 >
 > Can use: true, false
+>
+> _Only the server owner can use this command._
 
 ### command-gay
 > Enable gay command?
@@ -111,6 +131,11 @@
 
 ### command-kick
 > Enable kick command?
+>
+> Can use: true, false
+
+### command-mute
+> Enable mute command?
 >
 > Can use: true, false
 
@@ -123,11 +148,15 @@
 > Enable removeadmin command?
 >
 > Can use: true, false
+>
+> _Only the server administrator can use this command._
 
 ### command-removebypass
 > Enable removebypass command?
 >
 > Can use: true, false
+>
+> _Only the server administrator can use this command._
 
 ### command-showwarn
 > Enable showwarn command?
@@ -146,6 +175,11 @@
 
 ### command-unban
 > Enable unban command?
+>
+> Can use: true, false
+
+### command-unmute
+> Enable unmute command?
 >
 > Can use: true, false
 
