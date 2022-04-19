@@ -199,3 +199,8 @@
 > Can use: true, false
 >
 > _Only the server owner can use this command, and debug mode must be enabled._
+
+### music-bot
+> Enable music bot command?
+>
+> Can use: true, false
