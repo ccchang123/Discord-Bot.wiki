@@ -15,11 +15,13 @@ more features can be seen in the [commands](https://github.com/ccchang123/Discor
 ### Client Setup
 Setting up the Discord Bot is relatively painless:
 
-First, put discordbot.exe, config.json and lang folder in same folder
+First, install the [Python 3.10.4](https://www.python.org/downloads/) and [ffmpeg](https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/)
+
+Then, run the RunMeFirst.bat to install the python library.
 
 and use the file editor to set the [config.json](https://github.com/ccchang123/Discord-Bot/wiki/config) file.
 
-After that, configure the bot to ensure its connection to Discord.
+After that, you can run the RunMe.bat.
 
 Lazy to setup? **See Blow**
 
