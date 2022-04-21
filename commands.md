@@ -39,7 +39,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ### addbypass
 > Add a member to the bypass list
 >
-> Members will not be warned, kicked, banned when they are in the bypass list
+> Members will not be warned, muted, kicked, banned when they are in the bypass list
 >
 > _Only the server administrator can use this command._
 ### ban
