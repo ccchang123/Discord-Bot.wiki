@@ -19,9 +19,7 @@ First, install the [Python 3.10.4](https://www.python.org/downloads/), remember 
 
 ![123](https://cdn.discordapp.com/attachments/901082947732520980/965819759566417970/unknown.png?size=4096)
 
-and install the [ffmpeg](https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/).
-
-Then, run the RunMeFirst.bat to install the python library.
+Than, run the RunMeFirst.bat to install the python library.
 
 and use the file editor to set the [config.json](https://github.com/ccchang123/Discord-Bot/wiki/config) file.
 
