@@ -21,7 +21,7 @@ After that, you can run the **RunMe.bat**.
 
 **III. Server management**
 
-**IV. Self Test**
+**IV. Music bot**
 
 more features can be seen in the [commands](https://github.com/ccchang123/Discord-Bot/wiki/commands) and [config](https://github.com/ccchang123/Discord-Bot/wiki/config) wiki.
 
