@@ -2,10 +2,14 @@ You can also use the "menu" command in discord to get the command list.
 
 Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot/wiki/config#command-prefix) before the command.
 
+> [someVariable] – required 
+> 
+> (someVariable) – optional
+
 # User command
-### menu
+### menu (page)
 > Open the command menu.
-### gay
+### gay [member]
 > Get someone's gay level.
 >
 > _Just fun_
@@ -13,11 +17,11 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > Get the current time.
 # Admin command
 ## Bot management
-### chlang
+### chlang [language]
 > Change the bot language.
 >
 > _When restart the bot, the language setting will follow the config.json_
-### chact
+### chact [activity]
 > Change the bot activity.
 >
 > _When restart the bot, the activity setting will follow the config.json_
@@ -28,7 +32,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ### reload
 > Reload the config and language file.
 ## Server management
-### addadmin
+### addadmin [member]
 > Add a member to the administrator list
 >
 > Members can use admin command when ther are in the administrator list.
@@ -36,51 +40,57 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > If you have the administrator permission in discord, you also can use admin command.
 >
 > _Only the server administrator can use this command._
-### addbypass
+### addbypass [member]
 > Add a member to the bypass list
 >
 > Members will not be warned, muted, kicked, banned when they are in the bypass list
 >
 > _Only the server administrator can use this command._
-### ban
+### ban [member] (--sync) (reason)
 > Ban a user.
-### clear
+### clear [count] (member)
 > Clear the message.
 >
 > You can also mention a user for delete.
-### copy
+### copy (-d)
 > Copy the current channel.
 >
 > You can add "-d" in command to **copy and delete** the current channel.
-### clearwarn
+### clearwarn [member] (-a)
 > Clear member's warning.
 >
 > You can add "-a" to the end of the command to clear **all warnings**.
-### kick
+### cd
+> Delete the current channel.
+### ci
+> make current channel unavailable to other members.
+### kick [member] (--sync) (reason)
 > Kick a member.
 ### mute
 > Mute a member.
-### removeadmin
+### removeadmin [member]
 > Remove a member from the administrator list.
 >
 > _Only the server administrator can use this command._
-### removebypass
+### removebypass [member]
 > Remove a member from the bypass list.
 >
 > _Only the server administrator can use this command._
-### showwarn
+### showwarn [member]
 > Show the number of warnings for members.
-### tlm
+##3 slowmode (second)
+> set the slow mode delay for channel
+### tlm [message]
 > Send the Time-limited message.
 >
 > Messages will be deleted after 10 minutes.
-### unban
+### unban [member]
 > Unban a user.
-### unmute
+### unmute [member]
 > Unmute a member.
-### warn
+### warn [member] (--sync) (reason)
 > Warn a member.
-### uinfo
+### uinfo (member)
 > Show a member's information.
 ## Dangerous command
 ### RESET
