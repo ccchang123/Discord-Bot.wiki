@@ -66,7 +66,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > make current channel unavailable to other members.
 ### kick [member] (--sync) (reason)
 > Kick a member.
-### mute
+### mute [member] (--sync) (reason)
 > Mute a member.
 ### removeadmin [member]
 > Remove a member from the administrator list.
