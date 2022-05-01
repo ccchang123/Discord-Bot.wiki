@@ -27,22 +27,22 @@
 ### owner-id
 > What's the id of the server owner, usually is your id.
 >
-> If you want disable it, please type 000000000000000000
+> If you want disable it, please set 0
 
 ### local-channel-id
 > When a user joins this channel, the bot will create a temp voice channel.
 >
-> If you want disable it, please type 000000000000000000
+> If you want disable it, please set 0
 
 ### create-category-id
 > In which category the bot will create the temp voice channel.
 >
-> If you want disable it, please type 000000000000000000
+> If you want disable it, please set 0
 
 ### picture-only-channel-id
 > When user type in this channel, bot will delete message.
 >
-> If you want disable it, please type 000000000000000000
+> If you want disable it, please set 0
 
 ### auto-mute
 > How many warnings are there for members to automatically mute.
