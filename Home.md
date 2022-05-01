@@ -14,6 +14,10 @@ and use the file editor to set the [config.json](https://github.com/ccchang123/D
 
 After that, you can run the **RunMe.bat**.
 
+Lazy to setup?
+
+You can also [invite my](https://discord.com/api/oauth2/authorize?client_id=698811788300517376&permissions=8&scope=bot) bot to your server.
+
 ## Features
 **I. Temporary Voice Channel**
 
