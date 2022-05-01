@@ -15,6 +15,10 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > _Just fun_
 ### time
 > Get the current time.
+### !prefix
+> check the prefix of bot.
+### !function
+> check the function enable or disable.
 # Admin command
 ## Bot management
 ### chlang [language]
@@ -78,9 +82,11 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > _Only the server administrator can use this command._
 ### showwarn [member]
 > Show the number of warnings for members.
-##3 slowmode (second)
+### slowmode (second)
 > set the slow mode delay for channel
-### tlm [message]
+### send [member] [message]
+> Sending private messages to member with bot.
+### tlm [second] [message]
 > Send the Time-limited message.
 >
 > Messages will be deleted after 10 minutes.
@@ -100,7 +106,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 >
 > After you reset the bot, please setup the config and restart the bot.
 ## Music bot command
-### play (p)
+### play / p [music url / music name]
 > Play the music from url.
 ### pause
 > Pause the music.
@@ -108,11 +114,29 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > Resume the music.
 ### repeat
 > Switch the repeat mode.
-### volume
+### volume [volume(%)]
 > Change the volume of bot.
+### skip
+> skip the music.
 ### stop
-> Stop the music
+> Stop the music.
 ### connect
 > Let the bot connect to your channel.
 ### leave
 > Let the bot leave from your channel.
+### playlist / pl
+> Check the playlist.
+### listmove [before number] [after number] 
+> Move the playlist order.
+### listremove [number]
+> Remove the music from playlist.
+### listrandom
+> Shuffle playlist order.
+### favorite add [music url]
+> Add the music to your favorite list.
+### favorite remove [music number / -a]
+> Remove the music from your favorite list.
+### favorite list
+> Check your favorite list.
+### favorite play [music number / -a]
+> Play the music from your favorite list.
