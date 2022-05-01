@@ -1,5 +1,9 @@
 # Bot options
 
+### version
+> The bot version
+>
+> Don't change it.
 ### language
 > Set the bot language.
 >
@@ -57,6 +61,18 @@
 > How many warnings are there for members to automatically ban.
 >
 > If you want disable it, please do NOT set.
+
+# Chat filter option
+
+### chat-filter
+> Enable chat filter?
+> 
+> Can use: true, false
+
+### chat-filter-action
+> Action when member trigger the chat-filter
+> 
+> Can use: none, warn, mute, kick, ban
 
 # Debug option
 
