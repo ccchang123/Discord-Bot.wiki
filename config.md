@@ -70,6 +70,8 @@
 > Can use: true, false
 >
 > _If you enable the chat-filter, please edit the chatfilter.txt file._
+>
+> _And make sure use the Regular Expression(regex) system._
 
 ### chat-filter-action
 > Action when member trigger the chat-filter
