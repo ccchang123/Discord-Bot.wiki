@@ -33,12 +33,12 @@
 >
 > If you want disable it, please set 0
 
-### local-channel-id
+### enter-private-voice-channel-id
 > When a user joins this channel, the bot will create a temp voice channel.
 >
 > If you want disable it, please set 0
 
-### create-category-id
+### private-voice-category-id
 > In which category the bot will create the temp voice channel.
 >
 > If you want disable it, please set 0
