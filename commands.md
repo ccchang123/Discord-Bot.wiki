@@ -19,6 +19,8 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > check the prefix of bot.
 ### !function
 > check the function enable or disable.
+### !info
+> Check the informations of bot.
 # Admin command
 ## Bot management
 ### chlang [language]
@@ -120,8 +122,6 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > skip the music.
 ### stop
 > Stop the music.
-### connect
-> Let the bot connect to your channel.
 ### leave
 > Let the bot leave from your channel.
 ### playlist / pl
