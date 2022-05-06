@@ -25,8 +25,6 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ## Bot management
 ### chlang [language]
 > Change the bot language.
->
-> _When restart the bot, the language setting will follow the config.json_
 ### chact [activity]
 > Change the bot activity.
 >
@@ -34,7 +32,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ### exit
 > End the bot.
 >
-> _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command._
+> _Only the [bot owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command._
 ### reload
 > Reload the config and language file.
 ## Server management
@@ -104,7 +102,7 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 ### RESET
 > Clear **everything** in config.json and warns.json, and set to initial setting.
 >
-> _Only the [server owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
+> _Only the [bot owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command, and debug mode must be enabled._
 >
 > After you reset the bot, please setup the config and restart the bot.
 ## Music bot command
