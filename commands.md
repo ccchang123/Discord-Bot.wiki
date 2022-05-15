@@ -35,7 +35,11 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > _Only the [bot owner](https://github.com/ccchang123/Discord-Bot/wiki/config#owner-id) can use this command._
 ### reload
 > Reload the config and language file.
+
 ## Server management
+### add [option] [content]
+> Add the content to option.
+> 
 ### addadmin [member]
 > Add a member to the administrator list
 >
@@ -68,10 +72,16 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > Delete the current channel.
 ### ci
 > make current channel unavailable to other members.
+### check [option]
+> Check the option.
+> 
 ### kick [member] (--sync) (reason)
 > Kick a member.
 ### mute [member] (--sync) (reason)
 > Mute a member.
+### remove [option] [content]
+> Remove the content from option.
+> 
 ### removeadmin [member]
 > Remove a member from the administrator list.
 >
@@ -80,6 +90,9 @@ Attention! you should add the [prefix](https://github.com/ccchang123/Discord-Bot
 > Remove a member from the bypass list.
 >
 > _Only the server administrator can use this command._
+### set [option] [content] (true/false)
+> Set the server functions.
+> 
 ### showwarn [member]
 > Show the number of warnings for members.
 ### slowmode (second)
