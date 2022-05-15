@@ -15,21 +15,29 @@
 > Your discord bot token.
 
 ### command-prefix
-> What's the prefix with commands you want.
+> What the prefix with commands you want.
 >
+
+### custom-status
+> What the status do you want bot to show.
+> 
+> can use: online, offline, idle, dnd, invisible
 
 ### custom-activity
-> What's the text do you want bot display in activity status.
+> What the activity do you want bot to show.
 >
-> _If you don't set, it will display current time._
+> can use: playing, streaming, listening, watching
+
+### activity-name
+> What the text do you want bot display in activity status.
 >
-> for example:
 
-"custom-activity": "Discord Bot"
+### activity-streaming-url
+> What link do you want the bot to streaming?.
+>
 
-![](https://cdn.discordapp.com/attachments/901082947732520980/964440089960796160/unknown.png?size=4096)
 ### owner-id
-> What's the id of the server owner, usually is your id.
+> What the id of the server owner, usually is your id.
 >
 > If you want disable it, please set 0
 
