@@ -16,7 +16,7 @@ After that, you can run the **RunMe.bat**.
 
 Lazy to setup?
 
-You can also [invite](https://discord.com/api/oauth2/authorize?client_id=698811788300517376&permissions=8&scope=bot) my bot to your server.
+You can also [invite](https://bit.ly/3MmyGYJ) my bot to your server.
 
 ## Features
 **I. Temporary Voice Channel**
